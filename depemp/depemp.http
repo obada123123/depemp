@@ -1,0 +1,6 @@
+@depemp_HostAddress = http://localhost:5177
+
+GET {{depemp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
